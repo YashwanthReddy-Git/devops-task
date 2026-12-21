@@ -1,1 +1,5 @@
+Hello from main and feature<<<<<<< HEAD
 Hello from main updated
+=======
+Hello from feature
+>>>>>>> feature-conflict
